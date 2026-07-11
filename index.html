@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Inscripción Carrera 5K</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">
+        <span>5K</span> Solidaria
+      </div>
+
+      <a href="#formulario" class="nav-button">Inscribirme</a>
+    </nav>
+
+    <section class="hero-content">
+      <div class="hero-text">
+        <p class="tag">Carrera benéfica</p>
+        <h1>10ma Edición 5K Ciencias Económicas</h1>
+        <p class="tag">Octavo semestre</p>
+        <p class="description">
+          Participa en nuestra carrera 5K y contribuye con una noble causa.
+          La inscripción se completa mediante la entrega de víveres.
+        </p>
+
+        <div class="event-info">
+          <div>
+            <strong>Fecha</strong>
+            <span>Domingo 9 de agosto</span>
+          </div>
+
+          <div>
+            <strong>Hora</strong>
+            <span>8:00 a. m.</span>
+          </div>
+
+          <div>
+            <strong>Inscripción</strong>
+            <span>Donación de víveres</span>
+          </div>
+        </div>
+
+        <a href="#formulario" class="primary-button">Realizar inscripción</a>
+      </div>
+
+      <div class="hero-card">
+        <h2>Control de inscripción</h2>
+        <p>Número de corredor automático</p>
+        <p>Registro ordenado</p>
+        <p>Control de víveres</p>
+        <p>Listado exportable</p>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section intro">
+      <p class="section-label">Información importante</p>
+      <h2>Antes de inscribirte</h2>
+      <p>
+        Completa el formulario con tus datos personales. Los campos marcados con
+        asterisco son obligatorios. Al finalizar, recibirás un código de corredor
+        que deberás presentar el día del evento.
+      </p>
+    </section>
+
+    <section class="form-section" id="formulario">
+      <div class="form-container">
+        <div class="form-info">
+          <p class="section-label">Formulario oficial</p>
+          <h2>Inscripción de corredor</h2>
+          <p>
+            La entrega de víveres será confirmada por la comisión de inscripciones
+            el día de la carrera. Tu estado inicial será registrado como
+            <strong>pendiente</strong>.
+          </p>
+
+          <div class="notice">
+            <strong>Recuerda:</strong>
+            La inscripción queda registrada, pero la entrega del número se realizará
+            al confirmar los víveres.
+          </div>
+        </div>
+
+        <form id="registrationForm" class="form-card">
+          <div class="form-group">
+            <label for="nombre">Nombre completo <span>*</span></label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Ej. Juan Pérez"
+              required
+            />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="telefono">Teléfono <span>*</span></label>
+              <input
+                type="tel"
+                id="telefono"
+                name="telefono"
+                placeholder="Ej. 55555555"
+                inputmode="numeric"
+                maxlength="8"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="cui">CUI <span>*</span></label>
+              <input
+                type="text"
+                id="cui"
+                name="cui"
+                placeholder="Ej. 1234567890101"
+                inputmode="numeric"
+                maxlength="13"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="correo">Correo electrónico <span>*</span></label>
+              <input
+                type="email"
+                id="correo"
+                name="correo"
+                placeholder="Ej. participante@correo.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="categoria">Categoría <span>*</span></label>
+              <select id="categoria" name="categoria" required>
+                <option value="">Selecciona una categoría</option>
+                <option value="Estudiantes">Estudiantes</option>
+                <option value="Docentes">Docentes</option>
+                <option value="Público general">Público general</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="academicFields" hidden>
+            <div class="form-group">
+              <label for="carnet">Carnet <span>*</span></label>
+              <input
+                type="text"
+                id="carnet"
+                name="carnet"
+                placeholder="Ej. 202400123"
+              />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="division">División <span>*</span></label>
+                <input
+                  type="text"
+                  id="division"
+                  name="division"
+                  placeholder="Ej. Ciencias Económicas"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="carrera">Carrera <span>*</span></label>
+                <input
+                  type="text"
+                  id="carrera"
+                  name="carrera"
+                  placeholder="Ej. Administración de Empresas"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="terms">
+            <input type="checkbox" id="aceptacion" required />
+            <label for="aceptacion">
+              Confirmo que mis datos son correctos y entiendo que debo entregar víveres
+              para completar mi participación.
+            </label>
+          </div>
+
+          <button type="submit" class="submit-button">
+            Registrar inscripción
+          </button>
+
+          <p class="required-note">Los campos con * son obligatorios.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="result-section" id="resultado" hidden>
+      <div class="result-card">
+        <p class="success-icon">✓</p>
+        <h2>Inscripción realizada correctamente</h2>
+
+        <div class="result-data">
+          <p><strong>Nombre:</strong> <span id="resultNombre"></span></p>
+          <p><strong>Código de corredor:</strong> <span id="resultCodigo"></span></p>
+          <p><strong>Estado de víveres:</strong> <span>Pendiente</span></p>
+          <p><strong>Número entregado:</strong> <span>No entregado</span></p>
+        </div>
+
+        <p class="result-message">
+          Presenta tu código el día de la carrera para confirmar la entrega de víveres
+          y recibir tu número de corredor.
+        </p>
+
+        <div class="result-actions">
+          <button type="button" class="whatsapp-button" id="sendWhatsApp">
+            Enviar código por WhatsApp
+          </button>
+
+          <button type="button" class="secondary-button" id="newRegistration">
+            Realizar otra inscripción
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Sistema de Inscripción y Control para Carrera 5K</p>
+    <span>Octavo Semestre</span>
+  </footer>
+
+  <script src="usac.js"></script>
+</body>
+</html>

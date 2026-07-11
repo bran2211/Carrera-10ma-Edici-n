@@ -1,0 +1,502 @@
+:root {
+  --primary: #0f766e;
+  --primary-dark: #115e59;
+  --secondary: #f97316;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --danger: #dc2626;
+  --success: #16a34a;
+  --shadow: 0 20px 60px rgba(15, 23, 42, 0.12);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.hero {
+  min-height: 100vh;
+  background:
+    linear-gradient(135deg, rgba(15, 118, 110, 0.95), rgba(15, 23, 42, 0.92)),
+    url("https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 24px;
+}
+
+.navbar {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.logo span {
+  background: white;
+  color: var(--primary);
+  padding: 6px 10px;
+  border-radius: 12px;
+  margin-right: 6px;
+}
+
+.nav-button,
+.primary-button,
+.submit-button,
+.secondary-button,
+.danger-button {
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 999px;
+  transition: 0.25s ease;
+}
+
+.nav-button {
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  padding: 10px 18px;
+}
+
+.nav-button:hover {
+  background: white;
+  color: var(--primary);
+}
+
+.hero-content {
+  max-width: 1180px;
+  margin: 110px auto 0;
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.tag,
+.section-label {
+  color: var(--secondary);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  font-size: clamp(2.8rem, 7vw, 5.8rem);
+  line-height: 0.95;
+  margin-bottom: 24px;
+}
+
+.description {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.86);
+  max-width: 650px;
+  margin-bottom: 28px;
+}
+
+.event-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.event-info div {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.20);
+  padding: 16px;
+  border-radius: 18px;
+  backdrop-filter: blur(8px);
+}
+
+.event-info strong {
+  display: block;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.event-info span {
+  font-weight: 700;
+}
+
+.primary-button,
+.submit-button {
+  display: inline-block;
+  background: var(--secondary);
+  color: white;
+  padding: 14px 26px;
+  box-shadow: 0 15px 35px rgba(249, 115, 22, 0.28);
+}
+
+.primary-button:hover,
+.submit-button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.hero-card {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 30px;
+  box-shadow: var(--shadow);
+}
+
+.hero-card h2 {
+  margin-bottom: 18px;
+}
+
+.hero-card p {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.section,
+.form-section,
+.admin-section,
+.result-section {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+.intro {
+  text-align: center;
+  max-width: 820px;
+}
+
+.intro h2,
+.form-info h2,
+.admin-header h2,
+.result-card h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.1;
+  margin-bottom: 18px;
+}
+
+.intro p {
+  color: var(--muted);
+}
+
+.form-container {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.form-info {
+  position: sticky;
+  top: 30px;
+}
+
+.form-info p {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.notice {
+  background: #ecfeff;
+  border: 1px solid #99f6e4;
+  padding: 18px;
+  border-radius: 18px;
+  color: var(--primary-dark);
+}
+
+.form-card,
+.result-card {
+  background: var(--card);
+  padding: 32px;
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+label span {
+  color: var(--danger);
+}
+
+input,
+select {
+  width: 100%;
+  border: 1px solid var(--border);
+  padding: 14px 15px;
+  border-radius: 14px;
+  font-size: 1rem;
+  background: white;
+  color: var(--text);
+  outline: none;
+  transition: 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.12);
+}
+
+.terms {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  gap: 12px;
+  align-items: start;
+  margin: 20px 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.terms input {
+  width: auto;
+  margin-top: 5px;
+}
+
+.submit-button {
+  width: 100%;
+  font-size: 1rem;
+}
+
+.required-note {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 14px;
+  text-align: center;
+}
+
+.result-section {
+  padding-top: 20px;
+}
+
+.result-card {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.success-icon {
+  width: 70px;
+  height: 70px;
+  background: #dcfce7;
+  color: var(--success);
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 2rem;
+  font-weight: 900;
+  margin: 0 auto 18px;
+}
+
+.result-data {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: 20px;
+  border-radius: 18px;
+  text-align: left;
+  margin: 22px 0;
+}
+
+.result-data p {
+  margin-bottom: 8px;
+}
+
+.result-message {
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+
+.secondary-button {
+  background: var(--primary);
+  color: white;
+  padding: 12px 20px;
+}
+
+.secondary-button:hover {
+  background: var(--primary-dark);
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: end;
+  margin-bottom: 25px;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.danger-button {
+  background: #fee2e2;
+  color: var(--danger);
+  padding: 12px 20px;
+}
+
+.danger-button:hover {
+  background: var(--danger);
+  color: white;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 950px;
+}
+
+th,
+td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.92rem;
+}
+
+th {
+  background: #f1f5f9;
+  font-weight: 800;
+}
+
+td {
+  color: var(--muted);
+}
+
+.footer {
+  text-align: center;
+  padding: 35px 20px;
+  background: #0f172a;
+  color: white;
+}
+
+.footer span {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .hero-content,
+  .form-container {
+    grid-template-columns: 1fr;
+  }
+
+  .form-info {
+    position: static;
+  }
+
+  .event-info {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-header {
+    align-items: start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 18px;
+  }
+
+  .navbar {
+    align-items: flex-start;
+    gap: 16px;
+    flex-direction: column;
+  }
+
+  .hero-content {
+    margin-top: 70px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .form-card,
+  .result-card {
+    padding: 24px;
+  }
+}
+/* Acciones de la confirmación de inscripción */
+.result-actions {
+  display: grid;
+  gap: 12px;
+}
+
+.whatsapp-button {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  border-radius: 999px;
+  background: #25d366;
+  color: #ffffff;
+  padding: 13px 20px;
+  font-size: 1rem;
+  font-weight: 700;
+  transition: 0.25s ease;
+  box-shadow: 0 12px 28px rgba(37, 211, 102, 0.22);
+}
+
+.whatsapp-button:hover {
+  background: #1ebe5d;
+  transform: translateY(-2px);
+}
+
+.whatsapp-button:active {
+  transform: translateY(0);
+}
+
+.whatsapp-button:focus-visible,
+.secondary-button:focus-visible {
+  outline: 3px solid rgba(15, 118, 110, 0.25);
+  outline-offset: 3px;
+}
